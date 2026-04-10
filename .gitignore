@@ -1,0 +1,22 @@
+# Build Artifacts
+backend/target/
+frontend/dist/
+frontend/build/
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# IDE / System
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Database
+*.mv.db
+*.trace.db
+
+# Logs
+*.log
